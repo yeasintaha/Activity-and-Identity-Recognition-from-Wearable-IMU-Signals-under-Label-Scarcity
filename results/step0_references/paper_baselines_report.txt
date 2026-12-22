@@ -1,0 +1,10 @@
+Reproduced Reference Baselines (MotionSense, 1% labeled, merge=20, split_seed=3431)
+Timestamp: 2026-12-21 04:10:04, train_seeds=[3431, 1, 2, 3, 4]
+Split sizes: train=216, val=2718, test=2724
+Selection rule: best validation Macro-F1; test evaluated once.
+
+Model                     Paper Acc  Paper F1  Repro Acc (mean+/-std)  Repro F1 (mean+/-std)
+DCNN                         0.7210    0.6370       0.7673 +/- 0.0196      0.7005 +/- 0.0228
+DeepSense                    0.7220    0.6500       0.7193 +/- 0.0096      0.6552 +/- 0.0110
+R-GRU                        0.8460    0.8060       0.7678 +/- 0.0393      0.7330 +/- 0.0300
+LIMU-BERT + GRU              0.9270    0.8990       0.9062 +/- 0.0089      0.8774 +/- 0.0119

@@ -1,0 +1,10 @@
+Frozen LIMU-BERT Embeddings with Downstream Heads (MotionSense, 1% labeled, merge=20, seed=3431)
+Timestamp: 2026-12-21 04:20:15, frozen_backbone_params=62,646, train_seeds=[3431, 1, 2, 3, 4]
+
+Head                Head Params  Emb Acc (mean+/-std)  Emb F1 (mean+/-std)     dAcc      dF1
+ClassifierGRU             9,186     0.9062 +/- 0.0089    0.8774 +/- 0.0119      N/A      N/A
+BaselineGRU               9,186     0.9031 +/- 0.0096    0.8717 +/- 0.0161  +0.1087  +0.1196
+DeepConvLSTM            283,654     0.9207 +/- 0.0078    0.8921 +/- 0.0085  +0.0333  +0.0379
+HARTransformer           72,006     0.9260 +/- 0.0110    0.8965 +/- 0.0114  +0.0995  +0.1251
+TCN                     106,438     0.9172 +/- 0.0123    0.8854 +/- 0.0143  +0.0057  +0.0014
+MultiScale1DCNN          66,342     0.9260 +/- 0.0123    0.8974 +/- 0.0149  +0.0010  -0.0024

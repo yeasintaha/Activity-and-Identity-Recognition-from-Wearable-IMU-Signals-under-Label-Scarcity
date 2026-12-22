@@ -1,0 +1,5 @@
+Model,Acc_Mean,Acc_Std,F1_Mean,F1_Std,Downstairs_F1,Upstairs_F1,Jogging_F1
+Raw MultiScale1DCNN,0.9247,0.0037,0.9002,0.0053,0.8189,0.7742,0.9322
+LIMU-BERT + HARTransformer,0.9260,0.0110,0.8965,0.0114,0.8981,0.8811,0.7390
+Logit Fusion (alpha=0.5),0.9590,0.0034,0.9401,0.0049,0.9025,0.9064,0.8910
+Logit Fusion (val-tuned alpha),0.9579,0.0029,0.9408,0.0039,0.8952,0.8903,0.9220

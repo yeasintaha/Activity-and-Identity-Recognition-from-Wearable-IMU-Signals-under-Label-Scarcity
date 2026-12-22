@@ -1,0 +1,14 @@
+Control Experiments (Raw Fusion Controls and Frozen LIMU-BERT + TCN Identity)
+Timestamp: 2026-12-21 04:29:03, GPU: NVIDIA GeForce RTX 5060 Laptop GPU
+
+Control 1: Raw-Only Fusion Controls (Activity, 6 classes, 5 seeds)
+  Raw MultiScale1DCNN (seed s)              Acc=0.9252+/-0.0029  F1=0.9007+/-0.0046  Down=0.8208 Up=0.7716 Jog=0.9334
+  Raw MultiScale1DCNN (seed s+100)          Acc=0.9240+/-0.0106  F1=0.9003+/-0.0125  Down=0.8231 Up=0.7745 Jog=0.9350
+  Raw TCN (seed s)                          Acc=0.9026+/-0.0145  F1=0.8723+/-0.0171  Down=0.7769 Up=0.7425 Jog=0.8810
+  Raw CNN1D 2-Seed Ensemble (alpha=0.5)     Acc=0.9303+/-0.0072  F1=0.9081+/-0.0087  Down=0.8442 Up=0.7808 Jog=0.9397
+  Raw CNN1D 2-Seed Ensemble (val-tuned)     Acc=0.9310+/-0.0064  F1=0.9085+/-0.0082  Down=0.8434 Up=0.7821 Jog=0.9393
+  Raw CNN1D + TCN Fusion (alpha=0.5)        Acc=0.9166+/-0.0110  F1=0.8900+/-0.0144  Down=0.8048 Up=0.7684 Jog=0.9072
+  Raw CNN1D + TCN Fusion (val-tuned)        Acc=0.9279+/-0.0063  F1=0.9037+/-0.0090  Down=0.8254 Up=0.7855 Jog=0.9279
+
+Control 2: Frozen LIMU-BERT + TCN (24 users, 216 train windows)
+  Frozen LIMU-BERT + TCN (107,608 p)  Acc=0.4396+/-0.0361  F1=0.4305+/-0.0378

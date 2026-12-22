@@ -1,0 +1,9 @@
+Task,Key,Label,Params,Acc_Mean,Acc_Std,F1_Mean,F1_Std,Alphas
+FusionControl,raw_cnn1d,Raw MultiScale1DCNN (seed s),34662,0.9252,0.0029,0.9007,0.0046,
+FusionControl,raw_cnn1d_seed2,Raw MultiScale1DCNN (seed s+100),34662,0.9240,0.0106,0.9003,0.0125,
+FusionControl,raw_tcn,Raw TCN (seed s),89542,0.9026,0.0145,0.8723,0.0171,
+FusionControl,ens_cnn1d_2seed_eq,Raw CNN1D 2-Seed Ensemble (alpha=0.5),,0.9303,0.0072,0.9081,0.0087,"[0.5, 0.5, 0.5, 0.5, 0.5]"
+FusionControl,ens_cnn1d_2seed_val,Raw CNN1D 2-Seed Ensemble (val-tuned),,0.9310,0.0064,0.9085,0.0082,"[0.3, 0.8, 0.6, 0.5, 0.5]"
+FusionControl,fuse_raw_cnn_tcn_eq,Raw CNN1D + TCN Fusion (alpha=0.5),,0.9166,0.0110,0.8900,0.0144,"[0.5, 0.5, 0.5, 0.5, 0.5]"
+FusionControl,fuse_raw_cnn_tcn_val,Raw CNN1D + TCN Fusion (val-tuned),,0.9279,0.0063,0.9037,0.0090,"[1.0, 0.8, 0.9, 0.7, 0.9]"
+IdentityControl,emb_tcn,Frozen LIMU-BERT + TCN (24 users),107608,0.4396,0.0361,0.4305,0.0378,
